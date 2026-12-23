@@ -1,0 +1,125 @@
+{
+  "exported_at": "2026-12-24",
+  "note": "Sanitized dashboard snapshot summary. Absolute paths, account emails/usernames, file titles, memory contents and operation details removed for public repo.",
+  "item_count": 398,
+  "items_by_category": {
+    "file": 50,
+    "generated": 45,
+    "memory": 55,
+    "project": 8,
+    "skill": 16,
+    "task": 67,
+    "trash": 17,
+    "uploaded": 140
+  },
+  "folders": [
+    "课程作业",
+    "文档报告",
+    "图片视频",
+    "其他"
+  ],
+  "services": [
+    {
+      "name": "Gmail",
+      "status": "已连接",
+      "purpose": "查收、搜索和管理邮件"
+    },
+    {
+      "name": "Google Drive",
+      "status": "已连接",
+      "purpose": "云盘文件查找、上传和整理"
+    },
+    {
+      "name": "GitHub",
+      "status": "已连接",
+      "purpose": "代码仓库协作"
+    },
+    {
+      "name": "Instagram",
+      "status": "已连接",
+      "purpose": "查看和发布 Instagram 内容"
+    },
+    {
+      "name": "Facebook",
+      "status": "已连接",
+      "purpose": "查看 Facebook 内容"
+    },
+    {
+      "name": "Cloudflare",
+      "status": "无法确认",
+      "purpose": "Cloudflare API 与 Pages 部署"
+    },
+    {
+      "name": "Muse 本机文件 - 台式机",
+      "status": "无法确认",
+      "purpose": "访问台式机已授权磁盘文件"
+    },
+    {
+      "name": "X（云浏览器）",
+      "status": "无法确认",
+      "purpose": "云浏览器登录操作 X 账号"
+    },
+    {
+      "name": "抖音网页版（云浏览器）",
+      "status": "无法确认",
+      "purpose": "每日续抖音火花"
+    }
+  ],
+  "storage": {
+    "usedBytes": 3509592064,
+    "totalBytes": 161043427328,
+    "categories": [
+      {
+        "key": "spaces",
+        "label": "空间",
+        "sizeBytes": 900825088
+      },
+      {
+        "key": "runtime",
+        "label": "工具运行时",
+        "sizeBytes": 590761984
+      },
+      {
+        "key": "other",
+        "label": "系统与其他",
+        "sizeBytes": 497156096
+      },
+      {
+        "key": "projects",
+        "label": "项目",
+        "sizeBytes": 453316608
+      },
+      {
+        "key": "browser",
+        "label": "云浏览器",
+        "sizeBytes": 398974976
+      },
+      {
+        "key": "files",
+        "label": "我的文件",
+        "sizeBytes": 397213696
+      },
+      {
+        "key": "skills",
+        "label": "Skills",
+        "sizeBytes": 86740992
+      },
+      {
+        "key": "uploads",
+        "label": "上传文件",
+        "sizeBytes": 50393088
+      },
+      {
+        "key": "media",
+        "label": "生成内容",
+        "sizeBytes": 27480064
+      },
+      {
+        "key": "memory",
+        "label": "记忆",
+        "sizeBytes": 724992
+      }
+    ]
+  },
+  "scanState": "idle"
+}

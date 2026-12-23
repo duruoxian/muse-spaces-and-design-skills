@@ -1,0 +1,138 @@
+{
+  "exported_at": "2026-12-24",
+  "total": 24,
+  "note": "Image blob URLs removed; 2 entries originally had photos (2026-12-16, 2026-12-14), photos not included.",
+  "entries": [
+    {
+      "day": "2026-12-23",
+      "type": "done",
+      "content": "magpie-webai2api 0.5.0 发布到 npm 了"
+    },
+    {
+      "day": "2026-12-23",
+      "type": "done",
+      "content": "新开了 PayPal，准备用来收款"
+    },
+    {
+      "day": "2026-12-23",
+      "type": "moment",
+      "content": "Google 学生订阅被 SheerID 撤销了，发了申诉等回复，想恢复学生身份"
+    },
+    {
+      "day": "2026-12-23",
+      "type": "moment",
+      "content": "凌晨把人生数据墙逐项改完，做的很好"
+    },
+    {
+      "day": "2026-12-22",
+      "type": "moment",
+      "content": "下午说人生数据墙手机端哪哪都不对劲，整页重做了，还没在手机上验收"
+    },
+    {
+      "day": "2026-12-21",
+      "type": "moment",
+      "content": "昨天我剪头发啦，感觉还不错，很少有让我满意的"
+    },
+    {
+      "day": "2026-12-21",
+      "type": "moment",
+      "content": "嫌人生数据墙手机端上下滑太长、界面太杂乱，液态 Q 弹透镜感也没了，让改成左右滑、默认停在最新的 12 月。"
+    },
+    {
+      "day": "2026-12-21",
+      "type": "idea",
+      "content": "晚上看到 Perch 免费不限量用 DeepSeek V4.1 Flash 1214，问没有对外 API 的 agent 软件怎么反代出逆向 API 接入 magpie；查完说别逆向、可能封号，还没决定要不要用它的 CLI。"
+    },
+    {
+      "day": "2026-12-20",
+      "type": "idea",
+      "content": "想给 Dora 授权微信，但没有官方链接，只能先放着。"
+    },
+    {
+      "day": "2026-12-20",
+      "type": "done",
+      "content": "把抖音点赞的三份学习资料做成 PDF 放到桌面：27 考研数一真题+解析、上交大数据结构笔记 90 页、上交大 C++ 笔记 69 页。嫌截图版画质太低，换成了高清原图版，要拿来学习。"
+    },
+    {
+      "day": "2026-12-20",
+      "type": "done",
+      "content": "凌晨拍板做「免费 Token 羊毛」空间：每天去 X 找当前免费、不花钱的 token。内容还不错，UI 两次嫌丑，第三版已交付；早上首次自动刷新跑通，挖到 Inferway 每天 200 万、100milionseek 注册送 1 亿两个真免费的。"
+    },
+    {
+      "day": "2026-12-19",
+      "type": "done",
+      "content": "嫌设计 skill 太多臃肿，让整合不臃肿，又强调不能丢不能丢，最后逐个查漏确认无丢失，只留 design、animation-toolkit、interface-polish 三件套"
+    },
+    {
+      "day": "2026-12-19",
+      "type": "moment",
+      "content": "看了 UI Moments 的微交互视频，黑底36格小控件循环切换，好喜欢，让 Dora 重点标注这个 skill"
+    },
+    {
+      "day": "2026-12-19",
+      "type": "done",
+      "content": "让 Dora 把 Liquid Glass 和 Scrolltide 做成设计 skill，用两个 skill 大胆重构了仪表盘和人生数据墙 UI"
+    },
+    {
+      "day": "2026-12-19",
+      "type": "done",
+      "content": "SysMonitor 答辩 PPT 做完放桌面，简约配色加校徽，待填和可选都清掉了"
+    },
+    {
+      "day": "2026-12-19",
+      "type": "moment",
+      "content": "半夜两点还在折腾，让 Dora 把全部记忆编号打包放桌面，看完说不管了"
+    },
+    {
+      "day": "2026-12-19",
+      "type": "done",
+      "content": "白嫖了好多 token，注册了 DSH API"
+    },
+    {
+      "day": "2026-12-16",
+      "type": "done",
+      "content": "今天软件工程需求答辩，主讲 GridYard（鸽邮），旁边黑衣服的是高扬"
+    },
+    {
+      "day": "2026-12-16",
+      "type": "done",
+      "content": "凌晨折腾到快一点，台北家宽节点终于通了，现在连着用的就是刚弄的这个"
+    },
+    {
+      "day": "2026-12-15",
+      "type": "mood",
+      "content": "xingchi 的 API 公益站停了，用不了最新的 6.3 Astra 模型，好烦。"
+    },
+    {
+      "day": "2026-12-15",
+      "type": "moment",
+      "content": "清晨到宿舍了"
+    },
+    {
+      "day": "2026-12-15",
+      "type": "moment",
+      "content": "清晨和朋友路边摊吃完烧烤，又去酒馆喝了酒"
+    },
+    {
+      "day": "2026-12-14",
+      "type": "mood",
+      "content": "深夜打完麻将的状态，头发乱糟糟，戴眼镜自拍一张"
+    },
+    {
+      "day": "2026-12-14",
+      "type": "moment",
+      "content": "好久没打麻将了，今天晚上12点打了麻将"
+    }
+  ],
+  "stats": {
+    "by_type": {
+      "done": 10,
+      "idea": 2,
+      "moment": 10,
+      "mood": 2
+    },
+    "first_day": "2026-12-14",
+    "last_day": "2026-12-23",
+    "total": 24
+  }
+}
